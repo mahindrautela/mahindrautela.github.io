@@ -15,7 +15,7 @@ permalink: /publications/
 
 <section class="publication-archive section shell" markdown="1">
 
-<div class="publication-metrics"><strong>32</strong> published articles &middot; <strong>29</strong> first-authored articles &middot; <strong>850</strong> citations &middot; <strong>13</strong> h-index</div>
+<div class="publication-metrics"><strong>32</strong> published articles &middot; <strong>29</strong> first-authored articles &middot; <strong>900</strong> citations &middot; <strong>14</strong> h-index</div>
 
 ## 2026
 
