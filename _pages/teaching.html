@@ -1,12 +1,36 @@
 ---
-layout: archive
-title: "Teaching"
+layout: home
+title: Teaching
+description: "Courses taught by Mahindra S. Rautela on scientific machine learning and foundation models for physical systems."
 permalink: /teaching/
-author_profile: true
 ---
 
-{% include base_path %}
+<section class="archive-hero section-tint">
+  <div class="shell">
+    <p class="section-kicker">Scientific machine learning</p>
+    <h1>Teaching</h1>
+    <p>My courses pair the theory behind machine learning models with hands-on examples from physics and engineering.</p>
+  </div>
+</section>
 
-{% for post in site.teaching reversed %}
-  {% include archive-single.html %}
-{% endfor %}
+<section class="teaching-archive section shell" aria-label="Courses">
+  {% assign today = site.time | date: '%Y-%m-%d' %}
+  {% assign courses = site.teaching | sort: 'date' | reverse %}
+  {% for course in courses %}
+    {% assign start_date = course.date | date: '%Y-%m-%d' %}
+    {% assign end_date = course.end_date | default: course.date | date: '%Y-%m-%d' %}
+    <article class="course-entry">
+      <div class="course-meta">
+        <p class="card-label">{% if today < start_date %}Upcoming{% elsif today <= end_date %}In progress{% else %}Past{% endif %}</p>
+        <time datetime="{{ start_date }}">{{ course.date | date: '%B %-d, %Y' }}</time>
+        {% if course.end_date %} – <time datetime="{{ end_date }}">{{ course.end_date | date: '%B %-d, %Y' }}</time>{% endif %}
+        <p>{{ course.location | escape }}</p>
+      </div>
+      <div>
+        <h2>{{ course.title | escape }}</h2>
+        <p><strong>{{ course.type | escape }}</strong> · {{ course.venue | escape }}</p>
+        {{ course.content | markdownify }}
+      </div>
+    </article>
+  {% endfor %}
+</section>

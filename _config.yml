@@ -203,8 +203,7 @@ kramdown:
 # Collections
 collections:
   teaching:
-    output: true
-    permalink: /:collection/:path/
+    output: false # Courses appear together on /teaching/.
   publications:
     output: true
     permalink: /:collection/:path/

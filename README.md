@@ -18,6 +18,7 @@ The site is available at `http://localhost:4000`. A production build uses `bundl
 - News: add a newest-first item to `_data/news.yml`. `date` and `text` are required; `url` and `link_label` are optional.
 - Homepage publications: add structured entries to `_data/publications.yml`. The complete bibliography remains in `_pages/publications.md`.
 - Biography, research, and talks: edit the matching Markdown file in `_pages/`.
+- Teaching entries go in `_teaching/`. Copy `2027-07-25-usnccm19.md` and update the course details. For multi-day courses, add an `end_date` in YYYY-MM-DD format. The site sets each course’s status at build time.
 - Profile photograph: replace `images/aps_pic.jpg` while retaining a roughly square crop and sensible file size.
 - CV: replace `files/MahindraSRautela_CV_O1.pdf` without changing its filename, or update links in `_pages/about.md` and `_pages/bio.md`.
 
