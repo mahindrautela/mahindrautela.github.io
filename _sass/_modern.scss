@@ -83,26 +83,31 @@ body.modern-site{font-family:"Newsreader",Georgia,serif}.wordmark,.hero h1,.sect
 /* Homepage research projects. */
 .research-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .75rem;
 
   article {
-    padding: 1rem 1.25rem;
+    padding: .85rem 1rem;
     border: 1px solid $line;
     border-radius: 4px;
 
-    // Cycle through light tints of Tableau orange, green, and blue.
-    @each $offset, $color in (1: #ff7f0e, 2: #2ca02c, 3: #1f77b4) {
-      &:nth-child(3n + #{$offset}) {
+    // Tableau orange, green, blue, purple, pink, and cyan.
+    $colors: #ff7f0e, #2ca02c, #1f77b4, #9467bd, #e377c2, #17becf;
+    @for $i from 1 through length($colors) {
+      $color: nth($colors, $i);
+      &:nth-child(#{length($colors)}n + #{$i}) {
         background-color: mix($color, $paper, 12%);
         border-color: mix($color, $paper, 52%);
       }
     }
   }
 
-  h3 { margin: 0 0 .5rem; font-size: 1rem; font-weight: 600; }
+  h3 { margin: 0 0 .35rem; font-size: 1rem; font-weight: 600; }
   h3 a { text-decoration-line: underline; }
   p { margin: 0; color: $ink; font-size: .88rem; line-height: 1.4; }
+}
+@media (max-width: 1000px) {
+  .research-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 700px) {
   .research-grid { grid-template-columns: 1fr; }

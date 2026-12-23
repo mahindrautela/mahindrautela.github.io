@@ -48,7 +48,7 @@ redirect_from: [/about/, /about.html]
       </article>
       <article>
         <h3><a href="https://github.com/mahindrautela/BOPINN">BOPINN</a></h3>
-        <p>Bayesian-optimized PINNs for parameter estimation</p>
+        <p>Bayesian optimization with PINNs</p>
       </article>
     </div>
   </div>
