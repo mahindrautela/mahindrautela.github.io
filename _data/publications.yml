@@ -1,4 +1,13 @@
 - year: 2026
+  month: Dec
+  type: Preprint
+  topic: Generative models
+  title: "PDE-CARMA: Ground-Truth-Free Inference-Time Selection in Conditional Generative PDE Surrogates via Cyclic Consistency"
+  authors: "Mahindra Rautela, Rupasree Dey, Ayan Biswas, Diane Oyen, Nathan DeBardeleben, Earl Lawrence, Bradley Love"
+  venue: "Research Square"
+  paper: "https://assets-eu.researchsquare.com/files/rs-11968170/v1_covered_c2f5942b-0be4-43e3-b9cd-de531266e74a.pdf?c=1796360101"
+  project: "https://mahindrautela.github.io/pde-carma/"
+- year: 2026
   type: Workshop
   topic: Flow matching
   title: "One Trajectory, Two Requirements: Accuracy and Local Stability in Euler Sampling for Flow-Matching Policies"

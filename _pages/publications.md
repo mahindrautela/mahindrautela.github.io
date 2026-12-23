@@ -15,17 +15,18 @@ permalink: /publications/
 
 <section class="publication-archive section shell" markdown="1">
 
-<div class="publication-metrics"><strong>32</strong> published articles &middot; <strong>29</strong> first-authored articles &middot; <strong>900</strong> citations &middot; <strong>14</strong> h-index</div>
+<div class="publication-metrics"><strong>33</strong> papers including preprints &middot; <strong>30</strong> first-authored papers &middot; <strong>900</strong> citations &middot; <strong>14</strong> h-index</div>
 
 ## 2026
 
-1. **Rautela, M.** (2026). One Trajectory, Two Requirements: Accuracy and Local Stability in Euler Sampling for Flow-Matching Policies. *CoRL 2026 TAG Workshop*. ([arxiv](https://arxiv.org/pdf/2611.13311))
-2. **Rautela, M.**, et al. (2026). Physics Foundation Models for Efficient Control of Fluid Flows. *ML4PS Workshop*. ([arxiv](https://arxiv.org/abs/2610.15173) / [project page](https://mahindrautela.github.io/morph/pfm4ctrl/))
-3. **Rautela, M.**, et al. (2026). Sim+Real: Joint Simulation - Experiment Training Improves Balanced Prediction in Physical Systems. *NeurIPS 2026 FMTS Workshop (Oral)*. ([arxiv](https://arxiv.org/abs/2610.01974) / [project page](https://mahindrautela.github.io/morph/simpreal/))
-4. **Rautela, M. S.**, & Scheinker, A. Foundation Models for Particle Accelerators. *Accepted at NeurIPS 2026*. ([arxiv](https://arxiv.org/abs/2611.02031) / [code](https://github.com/lanl/sensoformer))
-5. **Rautela, M. S.**, & Scheinker, A. A Foundation Model Approach to Particle Accelerator Operational Data. In *2nd ICML Workshop on Foundation Models for Structured Data*. 2026. ([paper](https://icml.cc/virtual/2026/71454))
-6. **Rautela, M.**, et al. "Out-of-distribution transfer of PDE foundation models to material dynamics under extreme loading." *AI & PDE: ICLR 2026 Workshop on AI and Partial Differential Equations*. ([paper](https://openreview.net/forum?id=yRC7DqRYsg) / [arxiv](https://arxiv.org/pdf/2603.04354) / [code](https://github.com/lanl/MORPH))
-7. **Rautela, M.**, et al. "PDE foundation model-accelerated inverse estimation of system parameters in inertial confinement fusion." *IPDPS Workshops 2026*. ([arxiv](https://arxiv.org/pdf/2603.04606) / [code](https://github.com/lanl/MORPH))
+1. **Rautela, M.**, Dey, R., Biswas, A., Oyen, D., DeBardeleben, N., Lawrence, E., & Love, B. (December 2026). PDE-CARMA: Ground-Truth-Free Inference-Time Selection in Conditional Generative PDE Surrogates via Cyclic Consistency. *Research Square preprint*. ([PDF](https://assets-eu.researchsquare.com/files/rs-11968170/v1_covered_c2f5942b-0be4-43e3-b9cd-de531266e74a.pdf?c=1796360101) / [project page](https://mahindrautela.github.io/pde-carma/))
+2. **Rautela, M.** (2026). One Trajectory, Two Requirements: Accuracy and Local Stability in Euler Sampling for Flow-Matching Policies. *CoRL 2026 TAG Workshop*. ([arxiv](https://arxiv.org/pdf/2611.13311))
+3. **Rautela, M.**, et al. (2026). Physics Foundation Models for Efficient Control of Fluid Flows. *ML4PS Workshop*. ([arxiv](https://arxiv.org/abs/2610.15173) / [project page](https://mahindrautela.github.io/morph/pfm4ctrl/))
+4. **Rautela, M.**, et al. (2026). Sim+Real: Joint Simulation - Experiment Training Improves Balanced Prediction in Physical Systems. *NeurIPS 2026 FMTS Workshop (Oral)*. ([arxiv](https://arxiv.org/abs/2610.01974) / [project page](https://mahindrautela.github.io/morph/simpreal/))
+5. **Rautela, M. S.**, & Scheinker, A. Foundation Models for Particle Accelerators. *Accepted at NeurIPS 2026*. ([arxiv](https://arxiv.org/abs/2611.02031) / [code](https://github.com/lanl/sensoformer))
+6. **Rautela, M. S.**, & Scheinker, A. A Foundation Model Approach to Particle Accelerator Operational Data. In *2nd ICML Workshop on Foundation Models for Structured Data*. 2026. ([paper](https://icml.cc/virtual/2026/71454))
+7. **Rautela, M.**, et al. "Out-of-distribution transfer of PDE foundation models to material dynamics under extreme loading." *AI & PDE: ICLR 2026 Workshop on AI and Partial Differential Equations*. ([paper](https://openreview.net/forum?id=yRC7DqRYsg) / [arxiv](https://arxiv.org/pdf/2603.04354) / [code](https://github.com/lanl/MORPH))
+8. **Rautela, M.**, et al. "PDE foundation model-accelerated inverse estimation of system parameters in inertial confinement fusion." *IPDPS Workshops 2026*. ([arxiv](https://arxiv.org/pdf/2603.04606) / [code](https://github.com/lanl/MORPH))
 
 
 ## 2025
