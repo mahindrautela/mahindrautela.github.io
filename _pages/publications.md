@@ -19,7 +19,7 @@ permalink: /publications/
 
 ## 2026
 
-1. **Rautela, M.**, Dey, R., Biswas, A., Oyen, D., DeBardeleben, N., Lawrence, E., & Love, B. (December 2026). PDE-CARMA: Ground-Truth-Free Inference-Time Selection in Conditional Generative PDE Surrogates via Cyclic Consistency. *Research Square preprint*. ([PDF](https://assets-eu.researchsquare.com/files/rs-11968170/v1_covered_c2f5942b-0be4-43e3-b9cd-de531266e74a.pdf?c=1796360101) / [project page](https://mahindrautela.github.io/pde-carma/))
+1. **Rautela, M.**, Dey, R., Biswas, A., Oyen, D., DeBardeleben, N., Lawrence, E., & Love, B. (December 2026). PDE-CARMA: Ground-Truth-Free Inference-Time Selection in Conditional Generative PDE Surrogates via Cyclic Consistency. *Preprint*. ([PDF](https://assets-eu.researchsquare.com/files/rs-11968170/v1_covered_c2f5942b-0be4-43e3-b9cd-de531266e74a.pdf?c=1796360101) / [project page](https://mahindrautela.github.io/pde-carma/))
 2. **Rautela, M.** (2026). One Trajectory, Two Requirements: Accuracy and Local Stability in Euler Sampling for Flow-Matching Policies. *CoRL 2026 TAG Workshop*. ([arxiv](https://arxiv.org/pdf/2611.13311))
 3. **Rautela, M.**, et al. (2026). Physics Foundation Models for Efficient Control of Fluid Flows. *ML4PS Workshop*. ([arxiv](https://arxiv.org/abs/2610.15173) / [project page](https://mahindrautela.github.io/morph/pfm4ctrl/))
 4. **Rautela, M.**, et al. (2026). Sim+Real: Joint Simulation - Experiment Training Improves Balanced Prediction in Physical Systems. *NeurIPS 2026 FMTS Workshop (Oral)*. ([arxiv](https://arxiv.org/abs/2610.01974) / [project page](https://mahindrautela.github.io/morph/simpreal/))
