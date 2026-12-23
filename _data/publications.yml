@@ -12,6 +12,7 @@
   authors: "Mahindra Rautela, Shaifalee Saxena, Alexander Scheinker"
   venue: "ML4PS Workshop"
   arxiv: "https://arxiv.org/abs/2610.15173"
+  project: "https://mahindrautela.github.io/morph/pfm4ctrl/"
 - year: 2026
   type: Workshop
   topic: Foundation models
@@ -19,7 +20,7 @@
   authors: "Mahindra Rautela, A. Scheinker, A. Biswas, D. Oyen, N. DeBardeleben, E. Lawrence"
   venue: "NeurIPS 2026 FMTS Workshop (Oral)"
   arxiv: "https://arxiv.org/abs/2610.01974"
-  code: "https://mahindrautela.github.io/morph/"
+  project: "https://mahindrautela.github.io/morph/simpreal/"
 - year: 2026
   type: Conference
   topic: Foundation models
@@ -60,6 +61,7 @@
   venue: "arXiv"
   arxiv: "https://arxiv.org/abs/2509.21670"
   code: "https://github.com/lanl/MORPH"
+  project: "https://mahindrautela.github.io/morph/"
 - year: 2025
   type: Conference
   topic: Particle accelerators

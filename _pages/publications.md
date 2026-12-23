@@ -20,8 +20,8 @@ permalink: /publications/
 ## 2026
 
 1. **Rautela, M.** (2026). One Trajectory, Two Requirements: Accuracy and Local Stability in Euler Sampling for Flow-Matching Policies. *CoRL 2026 TAG Workshop*. ([arxiv](https://arxiv.org/pdf/2611.13311))
-2. **Rautela, M.**, et al. (2026). Physics Foundation Models for Efficient Control of Fluid Flows. *ML4PS Workshop*. ([arxiv](https://arxiv.org/abs/2610.15173))
-3. **Rautela, M.**, et al. (2026). Sim+Real: Joint Simulation - Experiment Training Improves Balanced Prediction in Physical Systems. *NeurIPS 2026 FMTS Workshop (Oral)*. ([arxiv](https://arxiv.org/abs/2610.01974) / [code](https://mahindrautela.github.io/morph/))
+2. **Rautela, M.**, et al. (2026). Physics Foundation Models for Efficient Control of Fluid Flows. *ML4PS Workshop*. ([arxiv](https://arxiv.org/abs/2610.15173) / [project page](https://mahindrautela.github.io/morph/pfm4ctrl/))
+3. **Rautela, M.**, et al. (2026). Sim+Real: Joint Simulation - Experiment Training Improves Balanced Prediction in Physical Systems. *NeurIPS 2026 FMTS Workshop (Oral)*. ([arxiv](https://arxiv.org/abs/2610.01974) / [project page](https://mahindrautela.github.io/morph/simpreal/))
 4. **Rautela, M. S.**, & Scheinker, A. Foundation Models for Particle Accelerators. *Accepted at NeurIPS 2026*. ([arxiv](https://arxiv.org/abs/2611.02031) / [code](https://github.com/lanl/sensoformer))
 5. **Rautela, M. S.**, & Scheinker, A. A Foundation Model Approach to Particle Accelerator Operational Data. In *2nd ICML Workshop on Foundation Models for Structured Data*. 2026. ([paper](https://icml.cc/virtual/2026/71454))
 6. **Rautela, M.**, et al. "Out-of-distribution transfer of PDE foundation models to material dynamics under extreme loading." *AI & PDE: ICLR 2026 Workshop on AI and Partial Differential Equations*. ([paper](https://openreview.net/forum?id=yRC7DqRYsg) / [arxiv](https://arxiv.org/pdf/2603.04354) / [code](https://github.com/lanl/MORPH))
@@ -30,7 +30,7 @@ permalink: /publications/
 
 ## 2025
 
-1. **Rautela, M.S.**, Most, A., Mansingh, S., Love, B.C., Scheinker, A., Oyen, D., Debardeleben, N., Lawrence, E. and Biswas, A., 2025. Morph: Pde foundation models with arbitrary data modality. ([arxiv](https://arxiv.org/pdf/2509.21670) / [code](https://github.com/lanl/MORPH))
+1. **Rautela, M.S.**, Most, A., Mansingh, S., Love, B.C., Scheinker, A., Oyen, D., Debardeleben, N., Lawrence, E. and Biswas, A., 2025. MORPH: PDE foundation models with arbitrary data modality. ([arxiv](https://arxiv.org/pdf/2509.21670) / [code](https://github.com/lanl/MORPH) / [project page](https://mahindrautela.github.io/morph/))
 2. **M. Rautela** and A. Scheinker, "Advancing accelerator virtual beam diagnostics through Latent Evolution Modeling: An integrated solution to forward, inverse, tuning, and UQ problems", in *Proc. NAPAC2025*, Sacramento, CA, USA, Aug. 2025, pp. 38-41. doi:10.18429/JACoW-NAPAC2025-MOP002. ([paper](https://prebys.physics.ucdavis.edu/NAPAC-25/proceedings/doi/jacow-napac2025-mop002/index.html)/[arxiv](https://arxiv.org/abs/2602.22618))
 3. **Rautela, M.**, Williams, A., Scheinker, A. (2025). Time-inversion of spatiotemporal beam dynamics using uncertainty-aware latent evolution reversal. *Physical Review E*, 111(2), 025307. ([paper](https://doi.org/10.1103/PhysRevE.111.025307) / [arxiv](https://arxiv.org/abs/2408.07847) / [code](https://github.com/mahindrautela/rLEM) / [data](https://zenodo.org/records/10819001) / video)
 
