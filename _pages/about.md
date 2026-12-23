@@ -26,26 +26,26 @@ redirect_from: [/about/, /about.html]
   <div class="shell">
     <h2>Research</h2>
     <div class="research-grid">
-      <a href="https://mahindrautela.github.io/pde-carma/">
-        <h3>PDE-CARMA</h3>
+      <article>
+        <h3><a href="https://mahindrautela.github.io/pde-carma/">PDE-CARMA</a></h3>
         <p>Test-time improvement of generative models</p>
-      </a>
-      <a href="/sensoformer/">
-        <h3>SensOFormer</h3>
+      </article>
+      <article>
+        <h3><a href="/sensoformer/">SensOFormer</a></h3>
         <p>Particle accelerator foundation model</p>
-      </a>
-      <a href="/morph/">
-        <h3>MORPH</h3>
+      </article>
+      <article>
+        <h3><a href="/morph/">MORPH</a></h3>
         <p>PDE foundation model</p>
-      </a>
-      <a href="/lem/">
-        <h3>CLARM</h3>
+      </article>
+      <article>
+        <h3><a href="/lem/">CLARM</a></h3>
         <p>Beam dynamics generation and forecasting</p>
-      </a>
-      <a href="/hybrid/">
-        <h3>Inverse problems</h3>
+      </article>
+      <article>
+        <h3><a href="/hybrid/">Inverse problems</a></h3>
         <p>Physics-based and data-driven models</p>
-      </a>
+      </article>
     </div>
   </div>
 </section>

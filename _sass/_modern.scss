@@ -82,31 +82,22 @@ body.modern-site{font-family:"Newsreader",Georgia,serif}.wordmark,.hero h1,.sect
 
 /* Homepage research projects. */
 .research-grid {
-  display: flex;
-  flex-wrap: wrap;
-  gap: .75rem;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
 
-  a {
-    flex: 1 1 0;
-    padding: 1rem;
-    border: 1px solid $line;
-    border-radius: 3px;
-    text-decoration: none;
-
-    &:hover, &:focus-visible {
-      border-color: $accent;
-      h3 { text-decoration: underline; }
-    }
+  article {
+    padding: 1rem 1.25rem;
+    border: 1px solid #91acb5;
+    border-radius: 4px;
   }
 
-  h3 { margin: 0 0 .35rem; font-size: 1rem; font-weight: 600; }
+  h3 { margin: 0 0 .5rem; font-size: 1rem; font-weight: 600; }
+  h3 a { text-decoration-line: underline; }
   p { margin: 0; color: $ink; font-size: .88rem; line-height: 1.4; }
 }
-@media (max-width: 1100px) {
-  .research-grid a { flex-basis: 30%; }
-}
 @media (max-width: 700px) {
-  .research-grid a { flex-basis: 100%; }
+  .research-grid { grid-template-columns: 1fr; }
 }
 
 /* Software and data cards. */
