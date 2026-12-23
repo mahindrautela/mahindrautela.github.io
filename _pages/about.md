@@ -46,6 +46,10 @@ redirect_from: [/about/, /about.html]
         <h3><a href="/hybrid/">Inverse problems</a></h3>
         <p>Physics-based and data-driven models</p>
       </article>
+      <article>
+        <h3><a href="https://github.com/mahindrautela/BOPINN">BOPINN</a></h3>
+        <p>Bayesian-optimized PINNs for parameter estimation</p>
+      </article>
     </div>
   </div>
 </section>
