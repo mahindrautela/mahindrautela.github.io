@@ -88,8 +88,16 @@ body.modern-site{font-family:"Newsreader",Georgia,serif}.wordmark,.hero h1,.sect
 
   article {
     padding: 1rem 1.25rem;
-    border: 1px solid #91acb5;
+    border: 1px solid $line;
     border-radius: 4px;
+
+    // Cycle through light tints of Tableau orange, green, and blue.
+    @each $offset, $color in (1: #ff7f0e, 2: #2ca02c, 3: #1f77b4) {
+      &:nth-child(3n + #{$offset}) {
+        background-color: mix($color, $paper, 12%);
+        border-color: mix($color, $paper, 52%);
+      }
+    }
   }
 
   h3 { margin: 0 0 .5rem; font-size: 1rem; font-weight: 600; }
